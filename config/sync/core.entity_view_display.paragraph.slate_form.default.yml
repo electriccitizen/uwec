@@ -47,7 +47,7 @@ content:
     region: content
   field_slate_slug:
     type: string
-    label: above
+    label: hidden
     settings:
       link_to_entity: false
       link_rel: canonical

@@ -37,7 +37,7 @@ Drupal.behaviors.slateAnimate = {
         }
       }
 
-      //find option selected so can change the color of slate select
+      // toggle "selected" class on select tags based on selection
       slateRight.querySelectorAll('select').forEach((select)=>{
         select.addEventListener('change', ()=>{
           if(select.value != ''){
@@ -47,6 +47,16 @@ Drupal.behaviors.slateAnimate = {
           }
         });
       });
+
+      // fill in the hidden campaign slug field, from the provided field_slate_slug, if both exist
+      let slateSlug = slateRight.dataset.slateSlug;
+      if(slateSlug){
+        // the input element doesn't have a good identifier, so look by the parent div
+        let hiddenCampaignSlugInput = slateRight.querySelector('div[data-export="campaign_slug"] input');
+        if(hiddenCampaignSlugInput){
+          hiddenCampaignSlugInput.value = slateSlug;
+        }
+      }
     });
   }
 }

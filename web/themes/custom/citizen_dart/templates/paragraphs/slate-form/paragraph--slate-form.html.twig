@@ -47,7 +47,7 @@
 			{{ content.field_additional_text }}
 		</div>
 	{% endif %}
-	<div class="slate-right">
-		{{ content|without('field_formatted_headline','field_additional_text')}}
+	<div class="slate-right" data-slate-slug="{{ content.field_slate_slug.0 }}">
+		{{ content|without('field_formatted_headline', 'field_additional_text', 'field_slate_slug')}}
 	</div>
 {% endblock %}
