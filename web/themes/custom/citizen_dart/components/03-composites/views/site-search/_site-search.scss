@@ -1,0 +1,57 @@
+@use '../../../00-base/base' as *;
+@use '../views-mixins' as *;
+
+.view.site-search{
+	max-width:$textMax;
+	@include auto;
+
+	.views-row{
+		padding:0 2rem;
+		margin-bottom:4rem;
+		border-left:3px solid transparent;
+		&:hover{
+			border-left:3px solid $gold;
+		}
+	}
+
+	.views-field-title .field-content a{
+		font-size:130%;
+		color:#2b3594;
+	}
+
+	.views-field-search-api-excerpt .field-content{
+		font-size:85%;
+		color:#4d5156;
+	}
+
+	.views-exposed-form{
+		padding:4rem;
+		margin-bottom:2rem;
+	}
+
+	.views-exposed-form-inner{
+		margin:unset;
+		width:unset;
+		align-items:flex-end;
+		gap:1rem;
+
+		.form-item-query{
+			width:unset;
+			max-width:unset;
+			padding:unset;
+			margin:0;
+			flex:1;
+		}
+
+		.form-actions{
+			margin:0;
+			padding:0;
+			input{
+				margin:0;
+				padding:20px 37px;
+				height:unset;
+				min-width:unset;
+			}
+		}
+	}
+}

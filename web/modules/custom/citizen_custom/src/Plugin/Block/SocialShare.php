@@ -23,22 +23,22 @@ class SocialShare extends BlockBase {
   public function build() {
     // Get the current node.
     $node = \Drupal::routeMatch()->getParameter('node');
-    if ($node instanceof NodeInterface) {
-
-      // Get the variables we need to pass to twig.
+    if($node instanceof NodeInterface){
       $base_url = $GLOBALS['base_url'];
       $full_url = $node->toUrl()->toString();
       $title = $node->getTitle();
+      return [
+        '#theme' => 'social_share_block',
+        '#data' => [
+          'url' => $full_url,
+          'title' => $title,
+          'base_url' => $base_url,
+        ],
+      ];
     }
 
-    return [
-      '#theme' => 'social_share_block',
-      '#data' => [
-        'url' => $full_url,
-        'title' => $title,
-        'base_url' => $base_url,
-      ],
-    ];
+    // we don't have a node, so render nothing.
+    return [];
   }
 
   /**
