@@ -1,0 +1,14 @@
+{% extends 'block.html.twig' %}
+
+{% block blockContent %}
+	{{ attach_library('citizen_dart/site-search') }}
+	<a href="#" class="site-search-icon" aria-controls="site-search" role="button">
+		<span class="visually-hidden">Open Search</span>
+	</a>
+	<div id="site-search-panel" aria-hidden="true">
+		<form method="get" action="/search">
+			<label for="site-search-input">Search the UW-Eau Claire Website</label>
+			<input type="search" id="site-search-input" name="query" placeholder="What are you searching for?" value="{{ query }}">
+		</form>
+	</div>
+{% endblock %}

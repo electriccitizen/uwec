@@ -1,0 +1,20 @@
+uuid: 428781a7-e266-4d52-8253-aebd5b7410e9
+langcode: en
+status: true
+dependencies:
+  module:
+    - citizen_custom
+  theme:
+    - citizen_dart
+id: citizen_dart_sitesearch
+theme: citizen_dart
+region: header
+weight: -7
+provider: null
+plugin: citizen_custom_site_search
+settings:
+  id: citizen_custom_site_search
+  label: 'Site Search'
+  label_display: '0'
+  provider: citizen_custom
+visibility: {  }
