@@ -8,7 +8,7 @@
 .view.program-search {
   max-width: $contentStopMargin;
   @include auto;
-	.views-exposed-form{
+  .views-exposed-form{
     @include exposedForm;
     & {
       @include edgeToEdge;
@@ -23,7 +23,7 @@
         max-width: 100%;
       }
     }//end keyword wrapper
-		.advanced-form{
+    .advanced-form{
       color: $baseTextInvert;
       width: 100%;
       @include tab{
