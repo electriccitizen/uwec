@@ -35,7 +35,6 @@ PAGERS
   @include safeFlex(column,nowrap,center,center);
   text-decoration: none;
   text-align: center;
-  text-transform: uppercase;
   font-family: $header;
   font-size: 20px;
   position: relative;
@@ -49,13 +48,6 @@ PAGERS
   }
   svg{
     display: none;
-    // height: 12px;
-    // position: absolute;
-    // top: calc(50% - 7px);
-    // path,g{
-    //   fill: none;
-    //   stroke: $baseText;
-    // }
   }
 }
 
