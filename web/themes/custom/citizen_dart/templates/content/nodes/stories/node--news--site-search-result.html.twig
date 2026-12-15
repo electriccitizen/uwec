@@ -1,0 +1,11 @@
+{% extends 'node--site-search-result.html.twig' %}
+
+{% block content %}
+	<div class="subheader">
+		News
+		{% if not node.changed.isEmpty %}
+			| {{ node.changed.value|format_date('custom', 'F j, Y') }}
+		{% endif %}
+	</div>
+	{{- content -}}
+{% endblock %}

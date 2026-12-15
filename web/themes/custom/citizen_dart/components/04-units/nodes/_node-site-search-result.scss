@@ -1,0 +1,52 @@
+.node--site-search-result{
+	position:relative;
+	padding-right:120px;
+	&:has(.image){
+		min-height:100px;
+	}
+
+	&>.link{
+		font-size:120%;
+		color:#2b3594;
+		line-height:1;
+		&:hover{
+			text-decoration:underline;
+		}
+	}
+
+	&>.image{
+		position:absolute;
+		right:0;
+		top:0;
+		width:100px;
+		height:100px;
+		img{
+			font-size:80%;
+			line-height:1.1;
+		}
+	}
+
+	&>.content{
+		font-size:85%;
+		color:#4d5156;
+
+		.subheader{
+			font-size:90%;
+			color:#575757;
+		}
+
+		.field-program-type{
+			display:flex;
+			font-size:90%;
+			color:#575757;
+
+			&>div{
+				display:inline-flex;
+				&:not(:last-child)::after{
+					content:",";
+					margin-right:0.35rem;
+				}
+			}
+		}
+	}
+}

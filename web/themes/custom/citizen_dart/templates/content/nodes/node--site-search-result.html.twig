@@ -1,0 +1,24 @@
+{% set classes = [
+	'node--site-search-result',
+	'node--' ~ node.type.string ~ '--site-search-result',
+] %}
+
+<div{{ attributes.addClass(classes) }}>
+	{% block link %}
+		<a class="link" href="{{ url }}">{{ label.0['#context'].value }}</a>
+	{% endblock %}
+
+	{% block image %}
+		{% if (not node.field_image.isEmpty) and (node.field_image.target_id is not empty) %}
+			<div class="image">
+				{{ drupal_entity('media', node.field_image.target_id, 'square') }}
+			</div>
+		{% endif %}
+	{% endblock %}
+
+	<div class="content">
+		{%- block content -%}
+			{{- content -}}
+		{%- endblock -%}
+	</div>
+</div>

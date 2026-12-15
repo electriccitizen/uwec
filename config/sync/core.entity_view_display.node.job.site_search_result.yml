@@ -1,0 +1,70 @@
+uuid: 61e8686f-6875-4b8a-92e8-ec6be2220356
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.site_search_result
+    - field.field.node.job.body
+    - field.field.node.job.field_apply_by
+    - field.field.node.job.field_campus
+    - field.field.node.job.field_editorial_sections
+    - field.field.node.job.field_employment_category
+    - field.field.node.job.field_employment_type
+    - field.field.node.job.field_job_id
+    - field.field.node.job.field_office_term
+    - field.field.node.job.field_official_title
+    - field.field.node.job.field_page_family
+    - field.field.node.job.field_posted_on
+    - node.type.job
+  module:
+    - datetime
+    - layout_builder
+    - layout_builder_restrictions
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts: {  }
+      denylisted_blocks: {  }
+      allowlisted_blocks: {  }
+      restricted_categories: {  }
+id: node.job.site_search_result
+targetEntityType: node
+bundle: job
+mode: site_search_result
+content:
+  field_apply_by:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: number_date_short
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_posted_on:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: number_date_short
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  content_moderation_control: true
+  field_campus: true
+  field_editorial_sections: true
+  field_employment_category: true
+  field_employment_type: true
+  field_job_id: true
+  field_office_term: true
+  field_official_title: true
+  field_page_family: true
+  links: true
+  search_api_excerpt: true

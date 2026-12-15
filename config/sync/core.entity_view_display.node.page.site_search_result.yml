@@ -1,0 +1,89 @@
+uuid: 963a9526-abaf-429a-abc8-82c834e9281d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.site_search_result
+    - field.field.node.page.body
+    - field.field.node.page.field_editorial_sections
+    - field.field.node.page.field_exclude_search
+    - field.field.node.page.field_formatted_title
+    - field.field.node.page.field_hero
+    - field.field.node.page.field_hide_nav
+    - field.field.node.page.field_meta_description
+    - field.field.node.page.field_metatags
+    - field.field.node.page.field_page_family
+    - field.field.node.page.field_paragraphs
+    - field.field.node.page.field_social_image
+    - field.field.node.page.field_subtitle
+    - field.field.node.page.layout_builder__layout
+    - node.type.page
+  module:
+    - layout_builder
+    - layout_builder_restrictions
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+  layout_builder_restrictions:
+    allowed_block_categories: {  }
+    entity_view_mode_restriction:
+      allowed_layouts:
+        - layout_onecol
+        - two_column_sidebar_left
+      denylisted_blocks: {  }
+      allowlisted_blocks:
+        System:
+          - system_breadcrumb_block
+      restricted_categories:
+        - '@entity'
+        - 'Chaos Tools'
+        - Devel
+        - Forms
+        - Help
+        - 'Inline blocks'
+        - 'Responsive Preview'
+        - 'Social Share'
+        - Superfish
+        - User
+        - core
+      blacklisted_blocks: {  }
+      whitelisted_blocks:
+        Menus:
+          - 'menu_block:main'
+          - 'system_menu_block:main'
+        System:
+          - system_breadcrumb_block
+_core:
+  default_config_hash: 7wKGv4EOoDBkl3EuUhFUj7CjK7rMk1IcYobz34TJh4c
+id: node.page.site_search_result
+targetEntityType: node
+bundle: page
+mode: site_search_result
+content:
+  field_meta_description:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  content_moderation_control: true
+  field_editorial_sections: true
+  field_exclude_search: true
+  field_formatted_title: true
+  field_hero: true
+  field_hide_nav: true
+  field_metatags: true
+  field_page_family: true
+  field_paragraphs: true
+  field_social_image: true
+  field_subtitle: true
+  layout_builder__layout: true
+  links: true
+  search_api_excerpt: true

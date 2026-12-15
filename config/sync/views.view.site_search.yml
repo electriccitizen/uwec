@@ -261,12 +261,18 @@ display:
       style:
         type: default
       row:
-        type: fields
+        type: search_api
         options:
-          default_field_elements: true
-          inline: {  }
-          separator: ''
-          hide_empty: false
+          view_modes:
+            'entity:node':
+              ':default': site_search_result
+              academic_program: ':default'
+              bios: ':default'
+              college: ':default'
+              department: ':default'
+              job: ':default'
+              news: ':default'
+              page: ':default'
       query:
         type: search_api_query
         options:
@@ -289,12 +295,13 @@ display:
       tags:
         - 'config:search_api.index.site_search'
         - 'search_api_list:site_search'
-  page_1:
-    id: page_1
-    display_title: Page
+  results_page:
+    id: results_page
+    display_title: 'Results Page'
     display_plugin: page
     position: 1
     display_options:
+      display_description: ''
       display_extenders: {  }
       path: search
     cache_metadata:

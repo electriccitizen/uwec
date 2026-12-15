@@ -1,0 +1,26 @@
+{% extends 'node--site-search-result.html.twig' %}
+
+{% block link %}
+	<a class="link" href="{{ url }}">{{ node.fullName }}</a>
+{% endblock %}
+
+{% block content %}
+	{# faculty/staff/employee profile #}
+	<div class="subheader">
+		{% if node.field_faculty_staff.empty %}
+			Employee
+		{% else %}
+			{{ node.field_faculty_staff.string|capitalize }}
+		{% endif %}
+		profile
+	</div>
+
+	{# title #}
+	{% if node.field_position_override.empty %}
+		{% if not node.field_position.empty %}
+			{{ node.field_position.string }}
+		{% endif %}
+	{% else %}
+		{{ node.field_position_override.string }}
+	{% endif %}
+{% endblock %}

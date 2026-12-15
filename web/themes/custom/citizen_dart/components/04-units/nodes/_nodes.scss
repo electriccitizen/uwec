@@ -20,6 +20,8 @@
 @forward 'testimonial-library/testimonial-library';
 @forward 'video-card-library/video-card-library';
 
+@forward 'node-site-search-result';
+
 @use '../../00-base/base' as *;
 @use 'node-mixins' as *;
 

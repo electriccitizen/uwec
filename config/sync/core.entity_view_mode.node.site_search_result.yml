@@ -1,0 +1,11 @@
+uuid: 1bbdea66-ba60-46f0-b9e5-0fbaeba45d9d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.site_search_result
+label: 'Site Search Result'
+description: 'A single result in Site Search'
+targetEntityType: node
+cache: true
