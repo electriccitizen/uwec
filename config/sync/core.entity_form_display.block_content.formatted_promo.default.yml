@@ -10,6 +10,7 @@ dependencies:
   module:
     - linkit
     - text
+    - text_with_summary
 id: block_content.formatted_promo.default
 targetEntityType: block_content
 bundle: formatted_promo

@@ -21,7 +21,7 @@ dependencies:
     - field_group
     - media_library
     - path
-    - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_access:

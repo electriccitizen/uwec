@@ -45,6 +45,7 @@ content:
     weight: 50
     region: content
 hidden:
+  created: true
   field_authored_placeholder: true
   field_campus_id: true
   field_first_name: true

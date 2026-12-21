@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - block_content
-    - text
+    - text_with_summary
 _core:
   default_config_hash: YFOT7X_HUo8Bwem0o5q2vJ3s5YNAbXQI46x41zmWuV0
 id: block_content.body
@@ -12,7 +12,7 @@ field_name: body
 entity_type: block_content
 type: text_with_summary
 settings: {  }
-module: text
+module: text_with_summary
 locked: false
 cardinality: 1
 translatable: true

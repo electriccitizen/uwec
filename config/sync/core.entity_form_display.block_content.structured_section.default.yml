@@ -19,6 +19,7 @@ dependencies:
     - media_library
     - paragraphs
     - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_call_to_action:

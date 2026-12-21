@@ -7,7 +7,7 @@ dependencies:
     - filter.format.basic_html
     - node.type.support_book
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: AIexSg7Kb09BqKg67KJMgUmZvxzcrE0KnGE4RkiImyE
 id: node.support_book.body

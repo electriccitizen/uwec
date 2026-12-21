@@ -7,7 +7,7 @@ dependencies:
     - filter.format.limited_html
     - node.type.page
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: cMg9yYI44GVy58DAC0oUqfNg829bvAjfVHM50m6Q6io
 id: node.page.body

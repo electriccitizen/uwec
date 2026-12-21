@@ -18,7 +18,6 @@ Drupal.behaviors.viewsExposed = {
 		   			}, 300);
 		 		});
       }
-      $('.view-header .search-terms').append(vars);
     });
   }
 };

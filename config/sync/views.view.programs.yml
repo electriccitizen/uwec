@@ -7,7 +7,6 @@ dependencies:
     - node.type.academic_program
     - taxonomy.vocabulary.campuses
     - taxonomy.vocabulary.degree_types
-    - taxonomy.vocabulary.list_widget
     - taxonomy.vocabulary.program_types
   content:
     - 'taxonomy_term:campuses:a89504b5-0889-47c7-b016-4e31ac48db41'
@@ -417,6 +416,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
