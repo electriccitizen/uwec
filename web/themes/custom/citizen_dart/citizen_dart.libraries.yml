@@ -80,6 +80,8 @@ featherlight:
   js:
     components-addons/featherlight/featherlight.min.js: { minified: true }
     components-addons/featherlight/featherlight.gallery.min.js: { minified: true }
+  dependencies:
+    - core/jquery
 formatted-promo:
   js:
     components/03-composites/blocks/formatted-promo/formatted-promo.js: {}
@@ -222,6 +224,8 @@ slick:
       components-addons/slick/slick-theme.css: {}
   js:
     components-addons/slick/slick.min.js: { minified: true }
+  dependencies:
+    - core/jquery
 snapshot-list:
   js:
     components/03-composites/paragraphs/snapshot-list/snapshot-list.js: {}
