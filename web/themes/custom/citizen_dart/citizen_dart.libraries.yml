@@ -15,9 +15,17 @@ global:
 academic-program-toggle:
   js:
     components/04-units/nodes/academic-program/program-toggle.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 accordion:
   js:
     components/03-composites/paragraphs/accordions/accordions.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 announcements:
   js:
     components/03-composites/blocks/announcements/ajax.js: {}
@@ -25,22 +33,45 @@ content-carousel:
   js:
     components/03-composites/paragraphs/content-carousel/content-carousel.js: {}
   dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
     - citizen_dart/slick
 ctas:
   js:
     components/03-composites/paragraphs/ctas/ctas.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 drawers:
   js:
     components/02-chunks/drawers/drawers.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 events-list:
   js:
     components/03-composites/paragraphs/events-list/events-list.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 external-articles:
   js:
     components/03-composites/paragraphs/external-articles/external-articles.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 facts-list:
   js:
     components/03-composites/paragraphs/facts-list/facts-list.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 featherlight:
   css:
     theme:
@@ -52,39 +83,80 @@ featherlight:
 formatted-promo:
   js:
     components/03-composites/blocks/formatted-promo/formatted-promo.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 forms:
   js:
     components/01-parts/forms/forms.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 galleries:
   js:
     components/03-composites/paragraphs/gallery/gallery.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 general-page:
   js:
     components/04-units/nodes/general-page/general-page.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 hallmark:
   js:
     components/03-composites/paragraphs/hallmark/hallmark.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 hero:
   js:
     components/03-composites/paragraphs/hero/hero.js: {}
   dependencies:
+    - core/drupal
+    - core/jquery
     - core/once
     - js_cookie/js-cookie
 hours:
   js:
     components/03-composites/paragraphs/hours-set/hours-set.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 image:
   js:
     components/03-composites/paragraphs/image/image.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 layout:
   js:
     components/03-composites/layout/layouts/layouts.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 list-view:
   js:
     components/03-composites/views/list-view.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 main-menu:
   js:
     components/02-chunks/navigation/main/main-navigation.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
 modal:
   js:
     components/02-chunks/modals/modals.js: {}
@@ -94,15 +166,31 @@ omnilert:
 page-structured-section:
   js:
     components/03-composites/blocks/page-structured-section/page-structured-section-animate.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 profiles-slider:
   js:
     components/03-composites/views/profiles/profiles-slider.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 section-menu:
   js:
     components/02-chunks/navigation/section-menu/section-menu.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 select-type:
   js:
     components/03-composites/paragraphs/select-type/select-type.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 select:
   css:
     theme:
@@ -110,12 +198,23 @@ select:
   js:
     components-addons/select2/select2.min.js: { minified: true }
     components/01-parts/forms/forms.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 site-search:
   js:
     components/03-composites/blocks/site-search/site-search.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
 slate-form:
   js:
     components/03-composites/paragraphs/slate-form/slate-form.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 slick:
   css:
     theme:
@@ -126,15 +225,31 @@ slick:
 snapshot-list:
   js:
     components/03-composites/paragraphs/snapshot-list/snapshot-list.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 social-share:
   js:
     components/03-composites/blocks/social-share/social-share.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 steps:
   js:
     components/03-composites/paragraphs/steps/steps.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 stories-video-list:
   js:
     components/03-composites/paragraphs/stories-video-list/stories-video-list.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 table:
   css:
     theme:
@@ -142,15 +257,35 @@ table:
   js:
     components/01-parts/tables/tables.js: {}
     components-addons/basictable/jquery.basictable.min.js: { minified: true }
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 testimonial-placer:
   js:
     components/03-composites/paragraphs/testimonial-placer/testimonial-placer.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 video:
   js:
     components/03-composites/paragraphs/video/video.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 views:
   js:
     components/03-composites/views/views.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
 wayfinding:
   js:
     components/03-composites/paragraphs/wayfinding/wayfinding.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/jquery
