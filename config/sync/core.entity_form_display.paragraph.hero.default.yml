@@ -17,6 +17,7 @@ dependencies:
     - linkit
     - media_library
     - text
+    - text_with_summary
 id: paragraph.hero.default
 targetEntityType: paragraph
 bundle: hero

@@ -13,7 +13,7 @@ dependencies:
   module:
     - content_moderation
     - smart_date
-    - text
+    - text_with_summary
 id: node.announcement.default
 targetEntityType: node
 bundle: announcement

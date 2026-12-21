@@ -8,7 +8,7 @@ dependencies:
   module:
     - node
     - taxonomy
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: xBcv_SSHGL3TT-7JpDr82JGquWge7hOYcRTT2J2U_b4
@@ -282,7 +282,7 @@ display:
         type: node_rss
         options:
           relationship: none
-          view_mode: default
+          view_mode: rss
       query:
         type: views_query
         options: {  }

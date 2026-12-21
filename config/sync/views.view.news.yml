@@ -4,9 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - core.entity_view_mode.node.widget
     - field.storage.node.body
-    - field.storage.node.field_eyebrow
     - field.storage.node.field_image
     - field.storage.node.field_intro_text
     - node.type.news
@@ -23,7 +21,7 @@ dependencies:
     - options
     - paragraphs
     - taxonomy
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: W1GJXPa413G1CGmeSx1K_NyP_cvEqAytiQN1Laghr_g
@@ -2158,6 +2156,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2202,6 +2202,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2246,6 +2248,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2736,6 +2740,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2780,6 +2786,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2824,6 +2832,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

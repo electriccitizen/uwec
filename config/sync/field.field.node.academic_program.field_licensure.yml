@@ -7,7 +7,7 @@ dependencies:
     - filter.format.limited_html
     - node.type.academic_program
   module:
-    - text
+    - text_with_summary
 id: node.academic_program.field_licensure
 field_name: field_licensure
 entity_type: node

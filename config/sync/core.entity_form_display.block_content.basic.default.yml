@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.basic
     - field.field.block_content.basic.body
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: PInaXukV8OVk7czFPlqxi54LnLph7yhhWXaxPutJlpc
 id: block_content.basic.default

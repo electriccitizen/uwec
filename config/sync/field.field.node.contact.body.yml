@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.contact
   module:
-    - text
+    - text_with_summary
 id: node.contact.body
 field_name: body
 entity_type: node

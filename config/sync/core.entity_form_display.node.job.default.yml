@@ -20,7 +20,7 @@ dependencies:
     - content_moderation
     - datetime
     - field_group
-    - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_access:
